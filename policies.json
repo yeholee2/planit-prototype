@@ -1,0 +1,122 @@
+[
+  {
+    "id": "k-pass",
+    "title": "K-패스 (대중교통 캐시백)",
+    "region": "전국",
+    "dday": 2,
+    "summary": "월 15회 이상 대중교통 이용 시 이용금액 일부를 환급.",
+    "tags": [
+      "대중교통",
+      "생활비",
+      "페이백"
+    ],
+    "applyUrl": "https://kpass.go.kr/",
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": 34,
+      "jobGroups": [],
+      "incomeMaxBand": 3
+    },
+    "benefit": {
+      "type": "payback",
+      "rate": 0.3,
+      "cap": 30000
+    }
+  },
+  {
+    "id": "youth-rent",
+    "title": "청년 월세 특별지원",
+    "region": "전국",
+    "dday": 37,
+    "summary": "청년 월세 부담을 낮추기 위한 현금성 지원.",
+    "tags": [
+      "주거",
+      "생활비",
+      "현금"
+    ],
+    "applyUrl": "https://www.youthcenter.go.kr/",
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": 34,
+      "jobGroups": [],
+      "incomeMaxBand": 2
+    },
+    "benefit": {
+      "type": "voucher",
+      "amount": 200000
+    }
+  },
+  {
+    "id": "youth-savings",
+    "title": "청년내일저축 (매칭저축)",
+    "region": "전국",
+    "dday": 12,
+    "summary": "청년의 자산형성을 위한 매칭저축 지원.",
+    "tags": [
+      "저축",
+      "금융",
+      "자산형성"
+    ],
+    "applyUrl": "https://www.gov.kr/",
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": 34,
+      "jobGroups": [],
+      "incomeMaxBand": 2
+    },
+    "benefit": {
+      "type": "savingsMatch",
+      "matchRate": 1.0,
+      "cap": 100000
+    }
+  },
+  {
+    "id": "seoul-deposit",
+    "title": "서울 청년 전세대출 이자지원",
+    "region": "서울",
+    "dday": 20,
+    "summary": "서울 거주 청년의 전세대출 이자 일부를 지원.",
+    "tags": [
+      "주거",
+      "금융",
+      "이자지원"
+    ],
+    "applyUrl": "https://www.seoul.go.kr/",
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": 39,
+      "jobGroups": [],
+      "incomeMaxBand": 3
+    },
+    "benefit": {
+      "type": "voucher",
+      "amount": 120000
+    }
+  },
+  {
+    "id": "job-support",
+    "title": "청년 취업 성공 패키지",
+    "region": "전국",
+    "dday": 9,
+    "summary": "취업 상담, 직무 교육, 알선 및 수당 지원.",
+    "tags": [
+      "취업",
+      "교육",
+      "상담"
+    ],
+    "applyUrl": "https://www.work.go.kr/",
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 34,
+      "jobGroups": [
+        "대학생",
+        "무직"
+      ],
+      "incomeMaxBand": 3
+    },
+    "benefit": {
+      "type": "voucher",
+      "amount": 500000
+    }
+  }
+]
